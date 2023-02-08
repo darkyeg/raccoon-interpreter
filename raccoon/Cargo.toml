@@ -1,0 +1,12 @@
+[package]
+name = "raccoon"
+version = "0.1.0-exp"
+edition = "2021"
+
+[dependencies]
+raccoon-api = { path = "../raccoon-api" }
+
+[dependencies.clap]
+version = "4.0.32"
+default-features = false
+features = ["derive", "std", "wrap_help"]
